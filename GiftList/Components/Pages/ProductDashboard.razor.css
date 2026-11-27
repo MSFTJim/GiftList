@@ -1,0 +1,62 @@
+.product-dashboard > * {
+    min-width: 0;
+}
+
+.dashboard-metrics {
+    margin-top: 1.25rem;
+}
+
+.metric-card {
+    height: 100%;
+    padding: .875rem 1rem;
+    background: var(--app-surface-raised);
+    border: 1px solid var(--app-border);
+    border-radius: .5rem;
+}
+
+.metric-card dt {
+    color: var(--app-accent-light);
+    font-size: .875rem;
+    font-weight: 600;
+}
+
+.metric-card dd {
+    margin: .35rem 0 0;
+    font-size: 1.5rem;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.card-surface {
+    --bs-card-bg: var(--app-surface);
+    --bs-card-color: var(--app-text);
+    --bs-card-cap-bg: var(--app-surface-raised);
+    --bs-card-cap-color: var(--app-text);
+    --bs-card-border-color: var(--app-border);
+}
+
+.btn-purple {
+    --bs-btn-color: #fff;
+    --bs-btn-bg: var(--app-primary);
+    --bs-btn-border-color: var(--app-primary);
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: var(--app-primary-hover);
+    --bs-btn-hover-border-color: var(--app-primary-hover);
+    --bs-btn-focus-shadow-rgb: 117, 84, 141;
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: var(--app-primary);
+    --bs-btn-active-border-color: var(--app-primary);
+    --bs-btn-disabled-color: #fff;
+    --bs-btn-disabled-bg: var(--app-primary);
+    --bs-btn-disabled-border-color: var(--app-primary);
+}
+
+::deep .product-table {
+    --bs-table-color: var(--app-text);
+    --bs-table-bg: var(--app-surface);
+    --bs-table-border-color: var(--app-border);
+    --bs-table-striped-bg: var(--app-surface-raised);
+    --bs-table-striped-color: var(--app-text);
+    --bs-table-hover-bg: var(--app-background);
+    --bs-table-hover-color: var(--app-text);
+}
